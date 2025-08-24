@@ -1,0 +1,29 @@
+{
+  "name": "http-client-mcp-server",
+  "version": "1.0.0",
+  "description": "A comprehensive MCP server for making HTTP requests with all methods (GET, POST, PUT, DELETE, etc.)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "inspector": "npx @modelcontextprotocol/inspector node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0"
+  },
+  "keywords": [
+    "mcp",
+    "http",
+    "client",
+    "api",
+    "requests",
+    "model-context-protocol"
+  ],
+  "author": "MCP Server Generator",
+  "license": "MIT",
+  "devDependencies": {}
+}
